@@ -21,14 +21,6 @@ This application generates strong random passwords containing uppercase letters,
 - Streamlit
 - Random Module
 
-  📂 Project Structure
-
-Random-Password-Generator/
-│
-├── pass.py
-├── README.md
-└── requirements.txt
-
  ▶️ How to Run the Project
 
 1. Clone the repository
